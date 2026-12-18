@@ -1520,3 +1520,134 @@
     animation-duration: 0.01ms !important;
   }
 }
+
+/* ===== Professions ===== */
+.professions-page {
+  padding: 34px 0 12px;
+}
+
+.professions-page__heading {
+  margin-bottom: 24px;
+}
+
+.professions-page__heading h1 {
+  margin: 12px 0 6px;
+  font-size: clamp(28px, 4vw, 38px);
+}
+
+.professions-page__heading p {
+  margin: 0;
+}
+
+.professions-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 18px;
+}
+
+.profession-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 16px;
+  padding: 22px;
+  border: 1px solid var(--color-border);
+  border-radius: 22px;
+  background: linear-gradient(145deg, #fff, #fbfdfb);
+  box-shadow: var(--shadow-card);
+  transition: transform 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.profession-card:hover {
+  transform: translateY(-2px);
+  border-color: #a8c8b3;
+  box-shadow: var(--shadow-hover);
+}
+
+.profession-card__header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.profession-card__icon {
+  display: grid;
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  place-items: center;
+  border-radius: 16px;
+  background: var(--color-brand-soft);
+  font-size: 22px;
+}
+
+.profession-card__name {
+  margin: 0;
+  font-size: 20px;
+}
+
+.profession-card__description {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.profession-card__skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.profession-card__skill {
+  padding: 4px 12px;
+  border: 1px solid #d6e7db;
+  border-radius: 999px;
+  background: var(--color-brand-soft);
+  color: var(--color-brand-dark);
+  font-size: 13px;
+  font-weight: 700;
+  direction: ltr;
+}
+
+.profession-card__meta {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin: auto 0 0;
+  padding-top: 16px;
+  border-top: 1px dashed var(--color-border);
+}
+
+.profession-card__meta dt {
+  color: var(--color-muted);
+  font-size: 12px;
+}
+
+.profession-card__meta dd {
+  margin: 2px 0 0;
+  color: var(--color-ink);
+  font-weight: 750;
+  overflow-wrap: anywhere;
+}
+
+.profession-card__meta dd small {
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+@media (max-width: 520px) {
+  .profession-card__meta {
+    grid-template-columns: 1fr;
+  }
+}
+
+.profession-card__extra {
+  padding: 12px 14px;
+  border-radius: 14px;
+  background: #f8faf7;
+  color: var(--color-ink);
+  font-size: 14px;
+}

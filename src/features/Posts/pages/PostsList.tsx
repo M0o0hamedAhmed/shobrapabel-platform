@@ -1,5 +1,7 @@
 import { useEffect, useState } from "react";
 import type { PostProps } from "../../../types/PostProps";
+import { getPosts } from "../../../services/postsApi";
+import CreatePost from "../CreatePost";
 
 function PostsList() {
     const [posts,setPosts] = useState<PostProps[]>([]);
@@ -11,11 +13,7 @@ function PostsList() {
 
         const fetchPosts = async () => {
             try {
-                const response = await fetch('https://jsonplaceholder.typicode.com/posts?_limit=5');
-                if (!response.ok) {
-                    throw new Error('Network response was not ok');
-                }
-                const data: PostProps[] = await response.json();
+                const data = await getPosts();
                 if (!ignoreResult) {
                     setPosts(data);
                 }
@@ -39,6 +37,7 @@ function PostsList() {
 
     return (
         <section className="posts-page" aria-labelledby="posts-page-heading">
+            <CreatePost/>
             <header className="posts-hero">
                 <div className="posts-hero__copy">
                     <span className="posts-hero__eyebrow">تجربة API</span>
