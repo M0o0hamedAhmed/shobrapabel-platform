@@ -32,6 +32,9 @@ function Header({ title }: HeaderProps) {
                     <NavLink to="/api-practice" className={({ isActive }) => `site-nav__link${isActive ? " active" : ""}`}>
                         منشورات
                     </NavLink>
+                      <NavLink to="/api-professions" className={({ isActive }) => `site-nav__link${isActive ? " active" : ""}`}>
+                        قائمة المهن
+                    </NavLink>
                 </nav>
             </div>
         </header>

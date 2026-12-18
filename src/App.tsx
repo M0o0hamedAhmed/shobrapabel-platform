@@ -7,6 +7,7 @@ import ServiceDetails from './features/services/pages/ServiceDetails';
 import ShoppingList from './features/shopping/pages/ShoppingList';
 import HomeCarePage from './features/home-care/pages/HomeCarePage';
 import PostsList from './features/Posts/pages/PostsList';
+import ProfessionsList from './features/Professions/pages/ProfessionsList';
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
        <Route path="/shopping-list" element={<ShoppingList />} />
        <Route path="/nursing-care" element={<HomeCarePage />} />
        <Route path="/api-practice" element={<PostsList />} />
+        <Route path="/api-professions" element={<ProfessionsList />} />
      </Routes>
     </MainLayout>
   );
